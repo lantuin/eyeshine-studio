@@ -1,0 +1,4 @@
+# Keep unencrypted source out of a public GitHub Pages repository!
+src/
+build_encrypted.mjs
+.DS_Store
